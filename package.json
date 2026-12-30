@@ -1,0 +1,7 @@
+{
+  "name": "quanto",
+  "version": "1.0.0",
+  "description": "Quanto — food delivery & restaurant discovery (Zomato-inspired replica)",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {}
+}
