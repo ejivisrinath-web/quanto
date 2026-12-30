@@ -1,5 +1,5 @@
-/* Quanto catalog data — structure modeled on REA-captured Zomato DOM/accessibility evidence */
-const IMG = '/img/';
+﻿/* Quanto catalog data — structure modeled on REA-captured Zomato DOM/accessibility evidence */
+const IMG = 'img/';
 
 const LOCATIONS = [
   {id:'cp', label:'Connaught Place, New Delhi', area:'Connaught Place, New Delhi', addr:'Ywca, Ashoka Rd, Hanuman Road Area, Connaught Place, New Delhi'},

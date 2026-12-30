@@ -1,7 +1,7 @@
-/* ===== QUANTO DESIGN SYSTEM — based on REA-captured Zomato design tokens ===== */
-@font-face{font-family:'Okra';src:url('/fonts/Okra-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
-@font-face{font-family:'Okra';src:url('/fonts/Okra-Medium.ttf') format('truetype');font-weight:600;font-display:swap}
-@font-face{font-family:'Okra';src:url('/fonts/Okra-Bold.ttf') format('truetype');font-weight:800;font-display:swap}
+﻿/* ===== QUANTO DESIGN SYSTEM — based on REA-captured Zomato design tokens ===== */
+@font-face{font-family:'Okra';src:url('fonts/Okra-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Okra';src:url('fonts/Okra-Medium.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Okra';src:url('fonts/Okra-Bold.ttf') format('truetype');font-weight:800;font-display:swap}
 :root{
   --brand:#E23744; --brand-dark:#E03546; --brand-bright:#EF4F5F;
   --ink:#1C1C1C; --muted:#696969; --subtle:#8c8c8c;
